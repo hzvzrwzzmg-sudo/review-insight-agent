@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "review-insight-agent"
+version = "1.0.0"
+description = "商品评论洞察与知识库 Agent（个人展示项目）"
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [{ name = "张梦娇" }]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-q"
